@@ -7,12 +7,8 @@ import {
 import type { GameResult } from './GameResultList'
 import PlayerStatsCalculator from './PlayerStatsCalculator'
 import PlayerStatsTrend from './PlayerStatsTrend'
-
-type Player = {
-  id: number
-  name: string
-  number: number
-}
+import CombinedPdfReportButton from './CombinedPdfReportButton'
+import type { Player } from '../domain/Player'
 
 type Props = {
   players: Player[]
@@ -121,6 +117,7 @@ function PlayerStatsManager({ players, games }: Props) {
   return (
     <section className="player-stats" id="player-stats">
       <h2>選手成績</h2>
+      <CombinedPdfReportButton games={games} players={players} records={records} />
       {games.length === 0 ? (
         <p className="empty-state">先に試合を登録してください。</p>
       ) : (

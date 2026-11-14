@@ -13,6 +13,7 @@
 - 画面上部のセクション移動ナビゲーション
 - 選手・試合データの `localStorage` 保存
 - 試合ごとの選手別打撃・投手成績入力と通算成績の自動集計
+- 試合結果、メンバー一覧、選手別通算成績を1つにまとめたPDF帳票の直接ダウンロード
 
 ## 起動方法
 
@@ -42,8 +43,11 @@ npm run lint
 - `src/components/PlayerStatsCalculator.tsx`: 選手ごとの通算成績を表示
 - `src/components/PlayerStatsTrend.tsx`: 試合ごとの選手成績推移をグラフ表示
 - `src/components/SectionNavigation.tsx`: 画面各セクションへのページ内リンク
+- `src/components/CombinedPdfReportButton.tsx`: 試合・メンバー・成績をまとめたPDF帳票の作成
 - `src/components/GameLineupManager.tsx`: 試合ごとのラインアップ入力・保存・確認を担当
 - `src/App.tsx`: 試合データの状態管理と `localStorage` 保存を担当
 - `docs/`: コンポーネントとドメインモデルの設計書
 
 得点計算の業務ルールを UI コンポーネントから分離することで、表示と計算それぞれの責務を明確にしています。設計書一覧は [docs/00-design-index.md](docs/00-design-index.md) を参照してください。
+
+選手成績セクションの「試合結果・メンバー・成績をPDF出力」ボタンから、現在登録されている全データをA4横のPDFとしてダウンロードできます。

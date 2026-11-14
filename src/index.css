@@ -97,6 +97,79 @@ textarea {
   background: var(--accent-bg);
 }
 
+.pdf-report-action {
+  margin: 0 0 24px;
+}
+
+.pdf-report-action .error-box {
+  margin-top: 12px;
+}
+
+.pdf-report-source {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 277mm;
+  z-index: -1;
+  padding: 8mm;
+  background: #fff;
+  color: #111;
+  font: 10pt/1.35 Arial, sans-serif;
+  letter-spacing: 0;
+  text-align: left;
+}
+
+.pdf-report-source h1 {
+  margin: 0 0 4mm;
+  font-size: 20pt;
+}
+
+.pdf-report-source h2 {
+  margin: 0 0 5mm;
+  padding-bottom: 2mm;
+  border-bottom: 1px solid #444;
+  font-size: 16pt;
+}
+
+.pdf-report-source h3 {
+  margin: 4mm 0 2mm;
+  font-size: 11pt;
+}
+
+.pdf-report-source h4 {
+  margin: 3mm 0 1mm;
+  font-size: 9pt;
+}
+
+.pdf-report-source p {
+  margin: 1mm 0;
+}
+
+.pdf-report-source table {
+  width: 100%;
+  margin: 2mm 0;
+  border-collapse: collapse;
+  font-size: 8pt;
+}
+
+.pdf-report-source th,
+.pdf-report-source td {
+  padding: 1.2mm;
+  border: 1px solid #777;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.pdf-report-source .pdf-outcome {
+  font-weight: 700;
+}
+
+.pdf-report-source .pdf-game-record {
+  margin: 0 0 6mm;
+  padding-bottom: 3mm;
+  border-bottom: 1px solid #bbb;
+}
+
 .game-registration,
 #game-results,
 #players,

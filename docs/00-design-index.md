@@ -18,6 +18,7 @@
 10. [10-player-stats-design.md](10-player-stats-design.md) - 選手別成績入力・計算
 11. [11-game-lineup-design.md](11-game-lineup-design.md) - 試合別ラインアップ
 12. [12-stats-trend-and-section-navigation.md](12-stats-trend-and-section-navigation.md) - 成績推移・画面内ナビゲーション
+13. [13-pdf-report-design.md](13-pdf-report-design.md) - PDF帳票出力
 
 ## 設計方針
 
